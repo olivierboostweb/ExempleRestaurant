@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="fr-CA">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pizza Express Hamilton | Pizza artisanale à Hamilton</title>
+    <meta name="description" content="Pizza Express Hamilton sert des pizzas artisanales, pâtes, desserts et boissons à Hamilton, Ontario. Réservation, commande en ligne et livraison locale.">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav container">
+        <a class="brand" href="#accueil" aria-label="Pizza Express Hamilton">
+          <span>PE</span>
+          <strong>Pizza Express <small>Hamilton</small></strong>
+        </a>
+
+        <button class="menu-button" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links">
+          <a href="#accueil" data-i18n="nav.home">Accueil</a>
+          <a href="#apropos" data-i18n="nav.about">À propos</a>
+          <a href="#menu" data-i18n="nav.menu">Menu</a>
+          <a href="#galerie" data-i18n="nav.gallery">Galerie</a>
+          <a href="#avis" data-i18n="nav.reviews">Avis</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+        </div>
+
+        <div class="language" aria-label="Choix de langue">
+          <button class="active" type="button" data-lang="fr">FR</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+
+        <a class="btn btn-primary nav-call" href="tel:+19055550198" data-i18n="cta.call">Appeler</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="accueil" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content reveal">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Pizza artisanale à Hamilton, Ontario</p>
+          <h1 data-i18n="hero.title">Des pizzas généreuses, croustillantes et prêtes quand vous l’êtes.</h1>
+          <p data-i18n="hero.text">Pizza Express Hamilton prépare chaque commande avec une pâte maison, des garnitures fraîches et un service rapide pour les repas sur place, à emporter ou en livraison.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#reservation" data-i18n="cta.reserve">Réserver une table</a>
+            <a class="btn btn-light" href="#menu" data-i18n="cta.order">Commander en ligne</a>
+          </div>
+          <div class="badges">
+            <span data-i18n="hero.badge1">Livraison locale</span>
+            <span data-i18n="hero.badge2">Take-out rapide</span>
+            <span data-i18n="hero.badge3">Sur place</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="apropos" class="section">
+        <div class="container split">
+          <div class="reveal">
+            <p class="eyebrow" data-i18n="about.eyebrow">À propos</p>
+            <h2 data-i18n="about.title">Votre adresse pizza de confiance au cœur de Hamilton.</h2>
+            <p data-i18n="about.text1">Fondée à Hamilton, Pizza Express Hamilton est née d’une idée simple : offrir une pizza fraîche, constante et accessible, sans sacrifier la qualité.</p>
+            <p data-i18n="about.text2">Notre équipe prépare les pâtes, sauces et garnitures avec soin pour servir les familles, étudiants, travailleurs et groupes de la région.</p>
+          </div>
+          <div class="info-card reveal">
+            <h3 data-i18n="hours.title">Ouvert aujourd’hui</h3>
+            <strong data-i18n="hours.today">11 h 00 à 22 h 00</strong>
+            <p>123 King Street East<br>Hamilton, ON L8N 1A9</p>
+            <a href="tel:+19055550198">+1 905 555-0198</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section warm">
+        <div class="container">
+          <div class="section-title reveal">
+            <p class="eyebrow" data-i18n="why.eyebrow">Pourquoi nous choisir</p>
+            <h2 data-i18n="why.title">Rapide, frais et toujours accueillant.</h2>
+          </div>
+          <div class="features">
+            <article class="feature reveal">
+              <span>01</span>
+              <h3 data-i18n="why.oneTitle">Pâte maison</h3>
+              <p data-i18n="why.oneText">Préparée quotidiennement pour une croûte légère, dorée et pleine de caractère.</p>
+            </article>
+            <article class="feature reveal">
+              <span>02</span>
+              <h3 data-i18n="why.twoTitle">Service express</h3>
+              <p data-i18n="why.twoText">Commandes efficaces, suivi clair et options flexibles pour emporter ou livrer.</p>
+            </article>
+            <article class="feature reveal">
+              <span>03</span>
+              <h3 data-i18n="why.threeTitle">Ingrédients frais</h3>
+              <p data-i18n="why.threeText">Légumes croquants, fromages de qualité et sauces préparées en petite quantité.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="menu" class="section">
+        <div class="container">
+          <div class="section-title reveal">
+            <p class="eyebrow" data-i18n="menu.eyebrow">Menu complet</p>
+            <h2 data-i18n="menu.title">Pizzas, plats, desserts et boissons.</h2>
+            <p data-i18n="menu.note">Nos plats peuvent contenir gluten, lait, œufs ou noix. Mentionnez toute allergie lors de la commande.</p>
+          </div>
+
+          <div class="menu-grid">
+            <article class="menu-card reveal">
+              <img src="https://images.unsplash.com/photo-1599021419847-d8a7a6aba5b4?auto=format&fit=crop&w=700&q=80" alt="Pain à l’ail gratiné">
+              <div>
+                <small data-i18n="cat.starters">Entrées</small>
+                <h3 data-i18n="item.garlicTitle">Pain à l’ail gratiné</h3>
+                <p data-i18n="item.garlicText">Beurre à l’ail, mozzarella, persil frais et sauce marinara.</p>
+                <strong>$8.95</strong>
+              </div>
+            </article>
+            <article class="menu-card reveal">
+              <img src="https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?auto=format&fit=crop&w=700&q=80" alt="Pizza Margherita">
+              <div>
+                <small data-i18n="cat.pizzas">Pizzas</small>
+                <h3 data-i18n="item.margheritaTitle">Margherita</h3>
+                <p data-i18n="item.margheritaText">Sauce tomate maison, mozzarella fraîche, basilic et parmesan.</p>
+                <strong>$16.95</strong>
+              </div>
+            </article>
+            <article class="menu-card reveal">
+              <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=700&q=80" alt="Pizza pepperoni">
+              <div>
+                <small data-i18n="cat.pizzas">Pizzas</small>
+                <h3 data-i18n="item.pepperoniTitle">Pepperoni Deluxe</h3>
+                <p data-i18n="item.pepperoniText">Pepperoni, mozzarella, champignons, poivrons et sauce signature.</p>
+                <strong>$19.95</strong>
+              </div>
+            </article>
+            <article class="menu-card reveal">
+              <img src="https://images.unsplash.com/photo-1528137871618-79d2761e3fd5?auto=format&fit=crop&w=700&q=80" alt="Pâtes Alfredo">
+              <div>
+                <small data-i18n="cat.mains">Plats</small>
+                <h3 data-i18n="item.alfredoTitle">Fettuccine Alfredo</h3>
+                <p data-i18n="item.alfredoText">Crème légère, parmesan, ail rôti et poulet grillé en option.</p>
+                <strong>$18.50</strong>
+              </div>
+            </article>
+            <article class="menu-card reveal">
+              <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=700&q=80" alt="Tiramisu">
+              <div>
+                <small data-i18n="cat.desserts">Desserts</small>
+                <h3 data-i18n="item.tiramisuTitle">Tiramisu</h3>
+                <p data-i18n="item.tiramisuText">Mascarpone, café espresso, cacao et biscuits savoiardi.</p>
+                <strong>$8.50</strong>
+              </div>
+            </article>
+            <article class="menu-card reveal">
+              <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=700&q=80" alt="Boisson pétillante froide">
+              <div>
+                <small data-i18n="cat.drinks">Boissons</small>
+                <h3 data-i18n="item.drinkTitle">Boissons pétillantes</h3>
+                <p data-i18n="item.drinkText">Cola, orange, citron-lime ou eau pétillante.</p>
+                <strong>$3.50</strong>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="galerie" class="section warm">
+        <div class="container">
+          <div class="section-title reveal">
+            <p class="eyebrow" data-i18n="gallery.eyebrow">Galerie</p>
+            <h2 data-i18n="gallery.title">Fraîchement sorti du four.</h2>
+          </div>
+          <div class="gallery">
+            <img class="reveal" src="https://images.unsplash.com/photo-1541745537411-b8046dc6d66c?auto=format&fit=crop&w=800&q=80" alt="Pizza tranchée prête à partager">
+            <img class="reveal" src="https://images.unsplash.com/photo-1548940740-204726a19be3?auto=format&fit=crop&w=800&q=80" alt="Restaurant chaleureux">
+            <img class="reveal" src="https://images.unsplash.com/photo-1571997478779-2adcbbe9ab2f?auto=format&fit=crop&w=800&q=80" alt="Dessert italien">
+          </div>
+        </div>
+      </section>
+
+      <section id="avis" class="section dark">
+        <div class="container">
+          <div class="section-title reveal">
+            <p class="eyebrow" data-i18n="reviews.eyebrow">Avis clients</p>
+            <h2 data-i18n="reviews.title">Ce que nos clients apprécient.</h2>
+          </div>
+          <div class="reviews">
+            <blockquote class="reveal">
+              <p data-i18n="review.one">“Pizza chaude, croûte parfaite et livraison plus rapide que prévu.”</p>
+              <cite>Marie L., Hamilton</cite>
+            </blockquote>
+            <blockquote class="reveal">
+              <p data-i18n="review.two">“Service sympathique et menu simple à choisir. Les pizzas végétariennes sont excellentes.”</p>
+              <cite>Daniel R., Stoney Creek</cite>
+            </blockquote>
+            <blockquote class="reveal">
+              <p data-i18n="review.three">“Nous avons réservé pour un groupe. Tout était prêt, frais et bien organisé.”</p>
+              <cite>Amira S., Ancaster</cite>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container contact-layout">
+          <div class="reveal">
+            <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
+            <h2 data-i18n="contact.title">Réservation, commande ou question?</h2>
+            <p data-i18n="contact.text">Appelez-nous ou envoyez une demande. Nous répondons rapidement pendant les heures d’ouverture.</p>
+            <div class="contact-card">
+              <p><strong data-i18n="contact.phone">Téléphone</strong><br><a href="tel:+19055550198">+1 905 555-0198</a></p>
+              <p><strong data-i18n="contact.email">Courriel</strong><br><a href="mailto:bonjour@pizzaexpresshamilton.ca">bonjour@pizzaexpresshamilton.ca</a></p>
+              <p><strong data-i18n="contact.address">Adresse</strong><br>123 King Street East, Hamilton, ON L8N 1A9</p>
+              <p><strong data-i18n="contact.hours">Heures</strong><br><span data-i18n="contact.hoursText">Lun-Jeu : 11 h-22 h | Ven-Sam : 11 h-23 h | Dim : 12 h-21 h</span></p>
+            </div>
+          </div>
+
+          <form id="reservation" class="form reveal">
+            <h3 data-i18n="form.title">Réserver une table</h3>
+            <label>
+              <span data-i18n="form.name">Nom complet</span>
+              <input type="text" name="name" required>
+            </label>
+            <label>
+              <span data-i18n="form.email">Courriel</span>
+              <input type="email" name="email" required>
+            </label>
+            <label>
+              <span data-i18n="form.phone">Téléphone</span>
+              <input type="tel" name="phone" required>
+            </label>
+            <div class="form-row">
+              <label>
+                <span data-i18n="form.date">Date souhaitée</span>
+                <input type="date" name="date" required>
+              </label>
+              <label>
+                <span data-i18n="form.time">Heure souhaitée</span>
+                <input type="time" name="time" required>
+              </label>
+            </div>
+            <label>
+              <span data-i18n="form.message">Message spécial</span>
+              <textarea name="message" rows="4"></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit" data-i18n="form.submit">Envoyer la demande</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <strong>Pizza Express Hamilton</strong>
+          <p data-i18n="footer.text">Pizza artisanale, plats italiens, livraison locale et accueil chaleureux à Hamilton.</p>
+        </div>
+        <div>
+          <strong data-i18n="footer.links">Liens rapides</strong>
+          <a href="#accueil" data-i18n="nav.home">Accueil</a>
+          <a href="#menu" data-i18n="nav.menu">Menu</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+        </div>
+        <div>
+          <strong data-i18n="footer.contact">Coordonnées</strong>
+          <a href="tel:+19055550198">+1 905 555-0198</a>
+          <a href="mailto:bonjour@pizzaexpresshamilton.ca">bonjour@pizzaexpresshamilton.ca</a>
+          <p>123 King Street East<br>Hamilton, ON L8N 1A9</p>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Pizza Express Hamilton. <span data-i18n="footer.rights">Tous droits réservés.</span></p>
+    </footer>
+  </body>
+</html>
